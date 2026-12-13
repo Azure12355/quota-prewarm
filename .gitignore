@@ -1,0 +1,9 @@
+.build/
+build/
+.DS_Store
+.swiftpm/
+*.xcodeproj/
+xcuserdata/
+# internal notes, not published
+PRODUCT.md
+docs/screenshots/menu-open.png

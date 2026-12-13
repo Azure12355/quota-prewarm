@@ -1,0 +1,15 @@
+# Antigravity · Claude/GPT 组：应用自动预热实测
+日志来源：~/Library/Application Support/QuotaPrewarm/events.jsonl（应用启动后发现该组无活动窗口，按「定时」自动发送）
+
+{"kind":"before","status":{"estimated":false,"noActiveWindow":true,"readAt":"2026-12-12T17:14:33-08:00","source":"agy usage · Claude and GPT models","usedPercent":0},"target":"agyThirdParty","time":"2026-12-12T17:14:33-08:00","trigger":"定时"}
+{"command":"agy -p hi --model claude-sonnet-5-5-low --print-timeout 120s","kind":"send","target":"agyThirdParty","time":"2026-12-12T17:14:33-08:00","trigger":"定时"}
+{"command":"agy -p hi --model claude-sonnet-5-5-low --print-timeout 120s","exitCode":0,"kind":"sent","output":"Hi! What can I help you with today?","seconds":9,"target":"agyThirdParty","time":"2026-12-12T17:14:42-08:00","timedOut":false}
+{"kind":"after","status":{"estimated":false,"noActiveWindow":false,"readAt":"2026-12-12T17:15:01-08:00","resetsAt":"2026-12-12T22:14:37-08:00","source":"agy usage · Claude and GPT models","usedPercent":3.9294779300689697},"target":"agyThirdParty","time":"2026-12-12T17:15:01-08:00","verified":true}
+{"kind":"app-start","time":"2026-12-12T17:14:21-08:00","version":"0.1"}
+
+# 之后手动复核（2026-12-12 17:15:10 PST）
+$ agy usage
+Gemini Models	Weekly Limit Remaining	65%	2026-12-17T23:47:19Z
+Gemini Models	Five Hour Limit Remaining	85%	2026-12-13T04:40:03Z
+Claude and GPT models	Weekly Limit Remaining	98%	2026-12-20T01:14:37Z
+Claude and GPT models	Five Hour Limit Remaining	96%	2026-12-13T06:14:37Z
